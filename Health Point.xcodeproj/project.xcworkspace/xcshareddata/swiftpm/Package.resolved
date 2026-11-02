@@ -1,5 +1,5 @@
 {
-  "originHash" : "13627112d3938c4d14c9f28a8b749507d874e2bef72710f1ba6a1024e1175888",
+  "originHash" : "0e5e8da3624dddecef2b650fb7a76f566fd6399d0fa7a6ac1a8bbd7182293354",
   "pins" : [
     {
       "identity" : "healthykit",
@@ -35,6 +35,24 @@
       "state" : {
         "revision" : "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
         "version" : "1.1.1"
+      }
+    },
+    {
+      "identity" : "swift-update",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TopScrech/swift-update.git",
+      "state" : {
+        "revision" : "a3dedb962391ed50c774e3fc6966098ed5b0d3b0",
+        "version" : "1.1.2"
+      }
+    },
+    {
+      "identity" : "swiftlintplugins",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SimplyDanny/SwiftLintPlugins",
+      "state" : {
+        "revision" : "ef7d692fc6706e8f5628e26bcafaefa445c58a97",
+        "version" : "0.65.1"
       }
     }
   ],
